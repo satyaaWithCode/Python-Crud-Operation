@@ -1,0 +1,1 @@
+DATABASE_URL = "mysql+pymysql://root:root123@localhost:3306/bookdb"
